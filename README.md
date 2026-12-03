@@ -89,6 +89,7 @@ Happy Coding! 🚀
 | [0054-spiral-matrix](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0118-pascals-triangle) |
 | [0162-find-peak-element](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0162-find-peak-element) |
 | [0229-majority-element-ii](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0268-missing-number) |
@@ -497,6 +498,7 @@ Happy Coding! 🚀
 | [0044-wildcard-matching](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0044-wildcard-matching) |
 | [0070-climbing-stairs](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0096-unique-binary-search-trees) |
+| [0118-pascals-triangle](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0118-pascals-triangle) |
 | [0338-counting-bits](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/0338-counting-bits) |
 ## Counting Sort
 |  |
