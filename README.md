@@ -163,6 +163,7 @@ Happy Coding! 🚀
 | [3701-compute-alternating-sum](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3895-count-digit-appearances) |
 | [3903-smallest-stable-index-i](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3903-smallest-stable-index-i) |
@@ -190,6 +191,7 @@ Happy Coding! 🚀
 | [3360-stone-removal-game](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3498-reverse-degree-of-a-string) |
 | [3701-compute-alternating-sum](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3701-compute-alternating-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -238,6 +240,7 @@ Happy Coding! 🚀
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3668-restore-finishing-order](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3668-restore-finishing-order) |
 | [3731-find-missing-elements](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 | [3945-digit-frequency-score](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3945-digit-frequency-score) |
 ## Sorting
 |  |
@@ -270,6 +273,7 @@ Happy Coding! 🚀
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2974-minimum-number-game](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
