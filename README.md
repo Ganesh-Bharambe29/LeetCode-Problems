@@ -605,4 +605,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/3411-maximum-subarray-with-equal-products) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ganesh-Bharambe29/LeetCode-Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
